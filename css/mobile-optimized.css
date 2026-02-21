@@ -1,0 +1,1164 @@
+/* ===================================
+   MOBILE OPTIMIZATION - CURRY SITE
+   Otimização completa para dispositivos mobile
+   =================================== */
+
+/* ===================================
+   BASE MOBILE OPTIMIZATION
+   =================================== */
+@media (max-width: 768px) {
+    /* Prevent horizontal scroll */
+    html, body {
+        overflow-x: hidden !important;
+        width: 100% !important;
+        max-width: 100vw !important;
+    }
+    
+    body {
+        font-size: 16px;
+        line-height: 1.6;
+        background: #000814 !important;
+    }
+    
+    /* All containers */
+    .container,
+    .container-fluid,
+    .row,
+    section,
+    div {
+        max-width: 100vw !important;
+        overflow-x: hidden !important;
+    }
+    
+    .container-fluid {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+    
+    .row {
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
+    
+    /* Images */
+    img,
+    video {
+        max-width: 100% !important;
+        height: auto !important;
+    }
+    
+    /* Page Loader - Manter consistente */
+    .page-loader {
+        position: fixed !important;
+        top: 0 !important;
+        left: 0 !important;
+        width: 100% !important;
+        height: 100% !important;
+        background: linear-gradient(135deg, var(--warriors-blue), var(--warriors-dark), var(--warriors-yellow)) !important;
+        z-index: 99999 !important;
+    }
+    
+    .loader-logo {
+        font-size: 60px !important;
+        font-weight: 700 !important;
+        color: var(--warriors-yellow) !important;
+        text-shadow: 0 0 30px rgba(255, 199, 44, 0.8) !important;
+    }
+    
+    /* ===================================
+       HEADER / NAVIGATION
+       =================================== */
+    .header-main {
+        padding: 10px 0 !important;
+        min-height: 60px !important;
+        position: fixed !important;
+        top: 0 !important;
+        left: 0 !important;
+        right: 0 !important;
+        width: 100% !important;
+        z-index: 10000 !important;
+        /* Background sólido sem transparência */
+        background: linear-gradient(180deg, rgb(0, 107, 182) 0%, rgb(29, 66, 138) 100%) !important;
+        border-bottom: 3px solid rgb(255, 199, 44) !important;
+        box-shadow: 0 5px 30px rgba(255, 199, 44, 0.3) !important;
+    }
+    
+    .navbar {
+        padding: 0 20px !important;
+    }
+    
+    .logo-gsw {
+        width: 40px !important;
+        height: 40px !important;
+    }
+    
+    .logo-text {
+        font-size: 22px !important;
+    }
+    
+    .menu-toggle {
+        padding: 10px !important;
+    }
+    
+    .navbar-menu a {
+        font-size: 16px !important;
+        padding: 18px 20px !important;
+    }
+    
+    /* ===================================
+       HERO SECTION
+       =================================== */
+    .hero-section {
+        min-height: auto !important;
+        padding: 90px 20px 40px !important;
+        background: linear-gradient(135deg, #003d66 0%, #006BB6 25%, #1D428A 50%, #006BB6 75%, #003d66 100%) !important;
+        position: relative !important;
+    }
+    
+    .hero-section .row {
+        flex-direction: column-reverse !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+    
+    .hero-section .col-lg-6,
+    .hero-section [class*="col-"] {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+        max-width: 100% !important;
+    }
+    
+    /* Remover elementos decorativos que podem causar diferenças visuais */
+    .hero-section::before {
+        display: block !important;
+        opacity: 0.5 !important;
+    }
+    
+    .hero-section::after {
+        display: none !important;
+    }
+    
+    .hero-content {
+        text-align: center !important;
+        padding: 0 !important;
+        min-height: auto !important;
+        margin-top: 20px !important;
+        margin-bottom: 0 !important;
+    }
+    
+    .hero-label {
+        font-size: 11px !important;
+        margin-bottom: 15px !important;
+        display: block !important;
+        color: var(--yellow) !important;
+        font-weight: 700 !important;
+        letter-spacing: 0.15em !important;
+        text-shadow: 0 0 10px rgba(255, 199, 44, 0.5) !important;
+    }
+    
+    .hero-title {
+        font-size: 42px !important;
+        line-height: 1 !important;
+        margin-bottom: 20px !important;
+    }
+    
+    .white-text {
+        font-size: 42px !important;
+        line-height: 1 !important;
+        color: #FFFFFF !important;
+        text-shadow: 0 2px 10px rgba(255, 199, 44, 0.3), 0 0 30px rgba(0, 107, 182, 0.2) !important;
+    }
+    
+    .yellow-text {
+        font-size: 42px !important;
+        line-height: 1 !important;
+        color: #FFC72C !important;
+        text-shadow: 0 0 20px rgba(255, 199, 44, 0.8), 0 0 40px rgba(255, 199, 44, 0.4) !important;
+    }
+    
+    .hero-description {
+        font-size: 15px !important;
+        line-height: 1.7 !important;
+        padding: 0 10px !important;
+        margin-bottom: 20px !important;
+        max-width: 100% !important;
+        color: #FFFFFF !important;
+        opacity: 0.95 !important;
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3) !important;
+    }
+    
+    /* Hero Images - Melhor layout mobile */
+    .hero-images {
+        height: auto !important;
+        padding: 15px 10px 5px 10px !important;
+        margin-bottom: 15px !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        gap: 10px !important;
+    }
+    
+    .hero-image-main,
+    .hero-image-secondary,
+    .hero-image-small {
+        position: relative !important;
+        top: auto !important;
+        left: auto !important;
+        right: auto !important;
+        bottom: auto !important;
+        transform: none !important;
+        margin: 0 auto !important;
+        width: 100% !important;
+    }
+    
+    .hero-image-main {
+        max-width: 320px !important;
+        height: 360px !important;
+        border: 4px solid var(--yellow) !important;
+        border-radius: 10px !important;
+        box-shadow: 0 10px 50px rgba(255, 199, 44, 0.3) !important;
+        background: rgba(0, 0, 0, 0.8) !important;
+        overflow: hidden !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+    }
+    
+    .hero-image-secondary {
+        max-width: 280px !important;
+        height: 320px !important;
+        border: 3px solid var(--yellow) !important;
+        border-radius: 8px !important;
+        box-shadow: 0 8px 30px rgba(0, 107, 182, 0.4) !important;
+        background: rgba(0, 0, 0, 0.8) !important;
+        overflow: hidden !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+    }
+    
+    .hero-image-small {
+        max-width: 240px !important;
+        height: 200px !important;
+        border: 3px solid var(--yellow) !important;
+        border-radius: 6px !important;
+        box-shadow: 0 5px 25px rgba(255, 199, 44, 0.3) !important;
+        background: rgba(0, 0, 0, 0.8) !important;
+        overflow: hidden !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+    }
+    
+    .hero-image-main:hover,
+    .hero-image-secondary:hover,
+    .hero-image-small:hover {
+        transform: none !important;
+    }
+    
+    /* Garantir que as imagens dentro dos containers tenham os mesmos estilos */
+    .hero-image-main img,
+    .hero-image-secondary img,
+    .hero-image-small img {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+        object-position: center center !important;
+        filter: brightness(1.1) contrast(1.05) !important;
+        transition: transform 1s ease !important;
+    }
+    
+    .scroll-indicator {
+        display: none !important;
+    }
+    
+    /* ===================================
+       PARTNERS BANNER
+       =================================== */
+    .partners-banner {
+        padding: 15px 0 !important;
+        /* Manter background gradiente amarelo original */
+        background: linear-gradient(90deg, #FFC72C 0%, #FFD700 50%, #FFC72C 100%) !important;
+        box-shadow: 0 4px 15px rgba(255, 199, 44, 0.4) !important;
+        border-top: 2px solid #FFD700 !important;
+        border-bottom: 2px solid #FFD700 !important;
+    }
+    
+    .partner-item {
+        font-size: 14px !important;
+        padding: 0 25px !important;
+        color: #FFFFFF !important;
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5) !important;
+    }
+    
+    /* ===================================
+       SECTIONS - GENERAL
+       =================================== */
+    .latest-work-section,
+    .about-section,
+    .gallery-section,
+    .gif-showcase-section,
+    .mvp-unanimous-section,
+    .curiosities-section,
+    .achievements-section,
+    .highlights-section,
+    .impact-section,
+    .contact-section {
+        padding: 60px 20px !important;
+        /* Garantir que seções são visíveis no mobile */
+        opacity: 1 !important;
+        transform: none !important;
+    }
+    
+    /* Manter os gradientes originais das seções */
+    .latest-work-section {
+        background: linear-gradient(180deg, #002a4a 0%, #006BB6 30%, #1D428A 50%, #006BB6 70%, #002a4a 100%) !important;
+    }
+    
+    .about-section {
+        background: linear-gradient(135deg, #1D428A 0%, #006BB6 50%, #003d66 100%) !important;
+    }
+    
+    .gallery-section {
+        background: linear-gradient(180deg, #003d66 0%, #006BB6 40%, #1D428A 60%, #003d66 100%) !important;
+    }
+    
+    .gif-showcase-section {
+        background: linear-gradient(180deg, #1D428A 0%, #006BB6 50%, #003d66 100%) !important;
+    }
+    
+    .mvp-unanimous-section {
+        background: linear-gradient(135deg, #003d66 0%, #006BB6 50%, #1D428A 100%) !important;
+    }
+    
+    .curiosities-section {
+        background: linear-gradient(180deg, #1D428A 0%, #006BB6 50%, #003d66 100%) !important;
+    }
+    
+    .achievements-section {
+        background: linear-gradient(180deg, #1D428A 0%, #006BB6 50%, #003d66 100%) !important;
+    }
+    
+    .highlights-section {
+        background: linear-gradient(180deg, #003d66 0%, #006BB6 50%, #1D428A 100%) !important;
+    }
+    
+    .impact-section {
+        background: linear-gradient(135deg, #1D428A 0%, #006BB6 50%, #003d66 100%) !important;
+    }
+    
+    .contact-section {
+        background: linear-gradient(180deg, #003d66 0%, #006BB6 50%, #1D428A 100%) !important;
+    }
+    
+    .section-header {
+        margin-bottom: 40px !important;
+        text-align: center !important;
+        padding: 0 15px !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+    }
+    
+    .section-title-large {
+        font-size: 40px !important;
+        line-height: 1.1 !important;
+        margin-bottom: 15px !important;
+        text-align: center !important;
+        color: #FFFFFF !important;
+        text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5) !important;
+        font-weight: 700 !important;
+    }
+    
+    .section-title {
+        font-size: 36px !important;
+        line-height: 1.1 !important;
+        margin-bottom: 15px !important;
+        text-align: center !important;
+        color: #FFFFFF !important;
+        text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5) !important;
+        font-weight: 700 !important;
+    }
+    
+    .section-subtitle {
+        font-size: 14px !important;
+        line-height: 1.6 !important;
+        padding: 0 !important;
+        text-align: center !important;
+        max-width: 95% !important;
+        color: #FFFFFF !important;
+        opacity: 0.9 !important;
+        text-shadow: 0 2px 10px rgba(0, 0, 0, 0.8) !important;
+        display: inline-block !important;
+        width: auto !important;
+        background: transparent !important;
+        border: none !important;
+    }
+    
+    /* ===================================
+       WORK SECTION
+       =================================== */
+    .work-grid-enhanced {
+        grid-template-columns: 1fr !important;
+        gap: 20px !important;
+    }
+    
+    .work-large {
+        grid-row: span 1 !important;
+        min-height: 400px !important;
+    }
+    
+    .work-item-enhanced {
+        height: 320px !important;
+        /* Manter bordas e efeitos originais */
+        display: flex !important;
+        overflow: hidden !important;
+    }
+    
+    .work-item-enhanced .work-image-wrapper {
+        border: 4px solid var(--yellow) !important;
+        height: 100% !important;
+        display: flex !important;
+        align-items: center !important;
+        overflow: hidden !important;
+    }
+    
+    .work-item-enhanced .work-image-wrapper img {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+        object-position: center !important;
+        flex-shrink: 0 !important;
+    }
+    
+    .work-item-enhanced .work-overlay {
+        padding: 25px !important;
+        background: linear-gradient(to bottom, 
+            rgba(0, 107, 182, 0.1) 0%, 
+            rgba(255, 199, 44, 0.5) 50%,
+            rgba(255, 199, 44, 0.85) 100%) !important;
+    }
+    
+    .work-item-enhanced .work-overlay h3 {
+        font-size: 32px !important;
+        color: #000000 !important;
+        text-shadow: none !important;
+    }
+    
+    .work-item-enhanced .work-overlay p {
+        font-size: 12px !important;
+        color: #000000 !important;
+        text-shadow: none !important;
+    }
+    
+    /* ===================================
+       ABOUT SECTION
+       =================================== */
+    .about-section .row {
+        flex-direction: column-reverse !important;
+    }
+    
+    .about-content {
+        padding: 0 !important;
+        text-align: center !important;
+        margin-bottom: 30px !important;
+    }
+    
+    .about-label {
+        text-align: center !important;
+        display: inline-block !important;
+        margin-bottom: 15px !important;
+        width: auto !important;
+    }
+    
+    /* Remover linha decorativa no mobile para melhor centralização */
+    .about-label::before,
+    .hero-label::before {
+        display: none !important;
+    }
+    
+    .about-title {
+        font-size: 38px !important;
+        line-height: 1.1 !important;
+        text-align: center !important;
+        margin-bottom: 20px !important;
+    }
+    
+    .about-text {
+        font-size: 15px !important;
+        line-height: 1.7 !important;
+        text-align: center !important;
+        margin-bottom: 20px !important;
+    }
+    
+    .about-image-wrapper {
+        height: 380px !important;
+        margin-bottom: 30px !important;
+        border: 5px solid var(--yellow) !important;
+        box-shadow: 0 10px 40px rgba(255, 199, 44, 0.3) !important;
+        display: flex !important;
+        align-items: center !important;
+        overflow: hidden !important;
+    }
+    
+    .about-image-wrapper img {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+        object-position: center !important;
+    }
+    
+    .about-stats {
+        grid-template-columns: 1fr !important;
+        gap: 20px !important;
+        margin-top: 30px !important;
+    }
+    
+    .stat-item {
+        padding: 25px 20px !important;
+        border: 2px solid var(--yellow) !important;
+        background: rgba(0, 20, 40, 0.6) !important;
+        box-shadow: 0 5px 20px rgba(255, 199, 44, 0.2) !important;
+    }
+    
+    .stat-number {
+        font-size: 42px !important;
+        color: var(--yellow) !important;
+    }
+    
+    .stat-label {
+        font-size: 13px !important;
+        color: rgba(255, 255, 255, 0.8) !important;
+    }
+    
+    /* ===================================
+       GALLERY SECTION
+       =================================== */
+    .gallery-grid {
+        grid-template-columns: 1fr !important;
+        gap: 20px !important;
+    }
+    
+    .gallery-large {
+        grid-column: span 1 !important;
+        grid-row: span 1 !important;
+    }
+    
+    .gallery-item {
+        height: 320px !important;
+        aspect-ratio: auto !important;
+        border: 3px solid rgba(255, 199, 44, 0.3) !important;
+        display: flex !important;
+        overflow: hidden !important;
+    }
+    
+    .gallery-item img {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+        object-position: center !important;
+    }
+    
+    .gallery-overlay {
+        padding: 25px !important;
+        background: linear-gradient(to bottom, 
+            rgba(0, 107, 182, 0.1) 0%, 
+            rgba(255, 199, 44, 0.5) 50%,
+            rgba(255, 199, 44, 0.85) 100%) !important;
+    }
+    
+    .gallery-overlay h3 {
+        font-size: 28px !important;
+        color: #000000 !important;
+        text-shadow: none !important;
+    }
+    
+    .gallery-overlay p {
+        font-size: 12px !important;
+        color: #000000 !important;
+        text-shadow: none !important;
+    }
+    
+    /* ===================================
+       GIF SHOWCASE SECTION
+       =================================== */
+    .gif-container {
+        grid-template-columns: 1fr !important;
+        gap: 25px !important;
+    }
+    
+    .gif-frame {
+        height: 280px !important;
+        display: flex !important;
+        align-items: center !important;
+        overflow: hidden !important;
+    }
+    
+    .gif-frame img,
+    .gif-frame video {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+    }
+    
+    .gif-description {
+        padding: 25px 20px !important;
+        text-align: center !important;
+    }
+    
+    .gif-description h3 {
+        font-size: 32px !important;
+        text-align: center !important;
+    }
+    
+    .gif-description p {
+        font-size: 14px !important;
+        text-align: center !important;
+    }
+    
+    .gif-stats {
+        grid-template-columns: 1fr !important;
+        gap: 15px !important;
+    }
+    
+    /* ===================================
+       MVP SECTION
+       =================================== */
+    .mvp-unanimous-section {
+        padding: 60px 20px !important;
+        overflow: visible !important;
+        min-height: auto !important;
+        /* Forçar visibilidade independente do IntersectionObserver */
+        opacity: 1 !important;
+        transform: none !important;
+    }
+    
+    .mvp-unanimous-content {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 30px !important;
+        grid-template-columns: none !important;
+    }
+    
+    .mvp-unanimous-section .row {
+        flex-direction: column-reverse !important;
+    }
+    
+    .mvp-text {
+        text-align: center !important;
+        margin-top: 30px !important;
+        padding: 0 !important;
+        border-left: none !important;
+        display: block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+    }
+    
+    .mvp-label {
+        font-size: 11px !important;
+        text-align: center !important;
+        display: block !important;
+        visibility: visible !important;
+        color: var(--yellow) !important;
+        margin-bottom: 15px !important;
+    }
+    
+    .mvp-title {
+        font-size: 38px !important;
+        line-height: 1.1 !important;
+        text-align: center !important;
+        margin-bottom: 20px !important;
+        display: block !important;
+        visibility: visible !important;
+    }
+    
+    .mvp-title .yellow-text,
+    .mvp-title .white-text {
+        display: block !important;
+        visibility: visible !important;
+    }
+    
+    .mvp-description {
+        font-size: 15px !important;
+        line-height: 1.7 !important;
+        text-align: center !important;
+        display: block !important;
+        visibility: visible !important;
+        margin-bottom: 30px !important;
+        padding: 0 10px !important;
+    }
+    
+    .mvp-date {
+        height: 400px !important;
+        margin-bottom: 30px !important;
+        display: flex !important;
+        visibility: visible !important;
+    }
+    
+    .mvp-date::before {
+        width: 180px !important;
+        height: 180px !important;
+        display: block !important;
+    }
+    
+    .date-day,
+    .date-month {
+        font-size: 70px !important;
+        display: inline-block !important;
+        visibility: visible !important;
+    }
+    
+    .date-separator {
+        font-size: 60px !important;
+        margin: 0 8px !important;
+        display: inline-block !important;
+        visibility: visible !important;
+    }
+    
+    .mvp-stats-inline {
+        flex-direction: column !important;
+        gap: 20px !important;
+        align-items: center !important;
+        display: flex !important;
+        visibility: visible !important;
+        width: 100% !important;
+    }
+    
+    .mvp-stat-item {
+        text-align: center !important;
+        display: flex !important;
+        flex-direction: column !important;
+        visibility: visible !important;
+    }
+    
+    .mvp-stat-item .stat-number {
+        font-size: 40px !important;
+        display: block !important;
+        visibility: visible !important;
+    }
+    
+    .mvp-stat-item .stat-label {
+        font-size: 13px !important;
+        display: block !important;
+        visibility: visible !important;
+    }
+    
+    /* ===================================
+       CURIOSITIES SECTION
+       =================================== */
+    .curiosity-item {
+        margin-bottom: 20px !important;
+        text-align: center !important;
+    }
+    
+    .curiosity-question {
+        font-size: 20px !important;
+        padding: 20px !important;
+        text-align: center !important;
+    }
+    
+    .curiosity-answer {
+        padding: 20px !important;
+        text-align: center !important;
+    }
+    
+    .curiosity-answer p {
+        font-size: 15px !important;
+        line-height: 1.7 !important;
+        text-align: center !important;
+    }
+    
+    /* ===================================
+       IMPACT SECTION
+       =================================== */
+    .impact-grid {
+        grid-template-columns: 1fr !important;
+        gap: 20px !important;
+    }
+    
+    .impact-card {
+        padding: 30px 20px !important;
+        text-align: center !important;
+        /* Manter background e bordas originais */
+        background: rgba(0, 20, 40, 0.8) !important;
+        border: 2px solid rgba(255, 199, 44, 0.2) !important;
+        box-shadow: 0 10px 30px rgba(0, 107, 182, 0.3) !important;
+    }
+    
+    .impact-icon {
+        width: 80px !important;
+        height: 80px !important;
+        margin: 0 auto 20px !important;
+        background: linear-gradient(135deg, var(--yellow) 0%, #FFD700 100%) !important;
+        box-shadow: 0 5px 20px rgba(255, 199, 44, 0.4) !important;
+    }
+    
+    .impact-icon i {
+        font-size: 36px !important;
+        color: #000000 !important;
+    }
+    
+    .impact-card h3 {
+        font-size: 20px !important;
+        margin-bottom: 12px !important;
+        text-align: center !important;
+        color: #FFC72C !important;
+    }
+    
+    .impact-card p {
+        font-size: 14px !important;
+        line-height: 1.6 !important;
+        text-align: center !important;
+        color: #FFFFFF !important;
+    }
+    
+    /* ===================================
+       ACHIEVEMENTS SECTION
+       =================================== */
+    .achievements-grid {
+        grid-template-columns: 1fr !important;
+        gap: 20px !important;
+    }
+    
+    .achievement-card {
+        padding: 30px 20px !important;
+        text-align: center !important;
+        background: rgba(0, 20, 40, 0.8) !important;
+        border: 2px solid rgba(255, 199, 44, 0.2) !important;
+        box-shadow: 0 10px 30px rgba(0, 107, 182, 0.3) !important;
+    }
+    
+    .achievement-icon {
+        width: 80px !important;
+        height: 80px !important;
+        margin: 0 auto 20px !important;
+        background: linear-gradient(135deg, var(--yellow) 0%, #FFD700 100%) !important;
+        box-shadow: 0 5px 20px rgba(255, 199, 44, 0.4) !important;
+    }
+    
+    .achievement-icon i {
+        font-size: 36px !important;
+        color: #000000 !important;
+    }
+    
+    .achievement-number {
+        font-size: 42px !important;
+        margin-bottom: 12px !important;
+        color: #FFC72C !important;
+    }
+    
+    .achievement-card p {
+        font-size: 14px !important;
+        line-height: 1.6 !important;
+        text-align: center !important;
+        color: #FFFFFF !important;
+    }
+    
+    /* ===================================
+       HIGHLIGHTS SECTION
+       =================================== */
+    .highlights-grid {
+        grid-template-columns: 1fr !important;
+        gap: 25px !important;
+    }
+    
+    .highlight-video {
+        height: 220px !important;
+        text-align: center !important;
+        display: flex !important;
+        align-items: center !important;
+        overflow: hidden !important;
+    }
+    
+    .highlight-video iframe,
+    .highlight-video video,
+    .highlight-video img {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+    }
+    
+    .video-label {
+        font-size: 13px !important;
+        text-align: center !important;
+    }
+    
+    /* ===================================
+       CONTACT SECTION
+       =================================== */
+    .contact-section {
+        text-align: center !important;
+    }
+    
+    .contact-content {
+        text-align: center !important;
+        padding: 0 !important;
+    }
+    
+    .contact-title {
+        font-size: 38px !important;
+        line-height: 1.1 !important;
+        text-align: center !important;
+        margin-bottom: 20px !important;
+    }
+    
+    .contact-content h3 {
+        font-size: 20px !important;
+        text-align: center !important;
+        margin-bottom: 15px !important;
+    }
+    
+    .contact-content p {
+        font-size: 15px !important;
+        line-height: 1.7 !important;
+        text-align: center !important;
+    }
+    
+    .social-links-footer {
+        flex-direction: column !important;
+        align-items: center !important;
+        gap: 15px !important;
+    }
+    
+    .social-links-footer a {
+        font-size: 15px !important;
+    }
+    
+    /* ===================================
+       FOOTER
+       =================================== */
+    .footer-hero {
+        padding: 50px 20px !important;
+        text-align: center !important;
+    }
+    
+    .footer-main-title {
+        font-size: 42px !important;
+        line-height: 1.1 !important;
+    }
+    
+    .footer-tagline {
+        font-size: 13px !important;
+        margin-top: 15px !important;
+    }
+    
+    .footer-logo {
+        width: 60px !important;
+        height: 60px !important;
+        margin: 0 auto 20px !important;
+    }
+    
+    .footer-content {
+        padding: 40px 20px !important;
+    }
+    
+    .footer-section {
+        margin-bottom: 30px !important;
+        text-align: center !important;
+    }
+    
+    .footer-section h4 {
+        font-size: 18px !important;
+        margin-bottom: 15px !important;
+        text-align: center !important;
+    }
+    
+    .footer-section ul {
+        text-align: center !important;
+    }
+    
+    .footer-section ul li {
+        margin-bottom: 10px !important;
+        text-align: center !important;
+    }
+    
+    .footer-bottom {
+        padding: 20px !important;
+        text-align: center !important;
+    }
+    
+    /* ===================================
+       BUTTONS
+       =================================== */
+    .btn-hero,
+    .btn-primary,
+    .btn-secondary,
+    .btn {
+        font-size: 14px !important;
+        padding: 12px 28px !important;
+        margin: 5px !important;
+        background: linear-gradient(135deg, #FFC72C 0%, #FFD700 100%) !important;
+        color: #000000 !important;
+        border: none !important;
+        font-weight: 700 !important;
+        text-transform: uppercase !important;
+        letter-spacing: 0.1em !important;
+        box-shadow: 0 5px 20px rgba(255, 199, 44, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.3) !important;
+        border-radius: 4px !important;
+        transition: all 0.4s ease !important;
+    }
+    
+    /* ===================================
+       PERFORMANCE OPTIMIZATION
+       =================================== */
+    /* Ajustar animações para serem mais suaves no mobile */
+    *,
+    *::before,
+    *::after {
+        animation-duration: 1.5s !important;
+        transition-duration: 0.6s !important;
+    }
+    
+    /* Disable complex effects */
+    .hero-section::before,
+    .hero-section::after,
+    .about-section::before,
+    .gallery-section::before {
+        display: none !important;
+    }
+    
+    /* Simplify hover effects on touch devices */
+    @media (hover: none) {
+        .hero-image-main:hover,
+        .hero-image-secondary:hover,
+        .hero-image-small:hover,
+        .work-item-enhanced:hover,
+        .gallery-item:hover,
+        .impact-card:hover,
+        .achievement-card:hover {
+            transform: none !important;
+        }
+        
+        .work-item-enhanced:hover .work-image-wrapper img,
+        .gallery-item:hover .gallery-image-wrap img {
+            transform: scale(1.02) !important;
+        }
+    }
+}
+
+/* ===================================
+   EXTRA SMALL DEVICES (< 400px)
+   =================================== */
+@media (max-width: 400px) {
+    .hero-title {
+        font-size: 36px !important;
+    }
+    
+    .white-text,
+    .yellow-text {
+        font-size: 36px !important;
+    }
+    
+    .hero-description {
+        font-size: 14px !important;
+    }
+    
+    .section-title-large {
+        font-size: 34px !important;
+    }
+    
+    .section-title {
+        font-size: 30px !important;
+    }
+    
+    .hero-image-main {
+        max-width: 280px !important;
+        height: 320px !important;
+    }
+    
+    .hero-image-secondary {
+        max-width: 240px !important;
+        height: 280px !important;
+    }
+    
+    .hero-image-small {
+        max-width: 200px !important;
+        height: 140px !important;
+    }
+    
+    .work-item-enhanced {
+        height: 280px !important;
+    }
+    
+    .gallery-item {
+        height: 280px !important;
+    }
+    
+    .gif-frame {
+        height: 230px !important;
+    }
+}
+
+/* ===================================
+   LANDSCAPE MODE OPTIMIZATION
+   =================================== */
+@media (max-width: 768px) and (orientation: landscape) {
+    .hero-section {
+        min-height: auto !important;
+        padding: 80px 20px 40px !important;
+    }
+    
+    .hero-images {
+        flex-direction: row !important;
+        flex-wrap: wrap !important;
+        justify-content: center !important;
+        gap: 8px !important;
+        padding: 15px 5px !important;
+    }
+    
+    .hero-image-main,
+    .hero-image-secondary,
+    .hero-image-small {
+        max-width: 180px !important;
+        height: 220px !important;
+    }
+    
+    .mvp-date {
+        height: 300px !important;
+    }
+}
+
+/* ===================================
+   OVERRIDE WARRIORS-ENHANCED STYLES
+   Garantir que estilos mobile sejam mantidos
+   =================================== */
+@media (max-width: 768px) {
+    /* Sobrescrever overlays do warriors-enhanced.css */
+    .work-overlay *,
+    .gallery-overlay *,
+    .image-overlay * {
+        color: #000000 !important;
+        text-shadow: none !important;
+    }
+    
+    /* Garantir que animações permaneçam suaves */
+    *,
+    *::before,
+    *::after {
+        animation-duration: 1.5s !important;
+        transition-duration: 0.6s !important;
+    }
+    
+    /* Forçar mvp-unanimous-content em coluna única */
+    .mvp-unanimous-content {
+        display: flex !important;
+        flex-direction: column !important;
+    }
+    
+    /* Regras gerais para eliminar espaços vazios em todas as imagens */
+    img {
+        display: block !important;
+        max-width: 100% !important;
+    }
+    
+    .work-item-enhanced img,
+    .gallery-item img,
+    .impact-card img,
+    .achievement-card img {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+        object-position: center !important;
+    }
+}
